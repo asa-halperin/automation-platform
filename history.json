@@ -1,80 +1,5 @@
 [
   {
-    "number": 17,
-    "url": "https://github.com/asa-halperin/automation-platform/actions/runs/46128076023",
-    "date": "2026-11-28T08:57:19.835Z",
-    "profiles": {
-      "calm": [
-        {
-          "title": "a 90 minute booking on Center Court costs 240",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "the same slot cannot be booked twice",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "slots are listed for every court and opening hour",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "slots request without a date is rejected",
-          "status": "expected",
-          "attempts": 1
-        }
-      ],
-      "flaky": [
-        {
-          "title": "a 90 minute booking on Center Court costs 240",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "the same slot cannot be booked twice",
-          "status": "unexpected",
-          "attempts": 3,
-          "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 409\nReceived: 503"
-        },
-        {
-          "title": "slots are listed for every court and opening hour",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "slots request without a date is rejected",
-          "status": "expected",
-          "attempts": 1
-        }
-      ],
-      "broken": [
-        {
-          "title": "a 90 minute booking on Center Court costs 240",
-          "status": "unexpected",
-          "attempts": 3,
-          "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 240\nReceived: 320"
-        },
-        {
-          "title": "the same slot cannot be booked twice",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "slots are listed for every court and opening hour",
-          "status": "expected",
-          "attempts": 1
-        },
-        {
-          "title": "slots request without a date is rejected",
-          "status": "expected",
-          "attempts": 1
-        }
-      ]
-    }
-  },
-  {
     "number": 18,
     "url": "https://github.com/asa-halperin/automation-platform/actions/runs/46244321834",
     "date": "2026-11-29T08:54:47.030Z",
@@ -828,6 +753,81 @@
     "number": 28,
     "url": "https://github.com/asa-halperin/automation-platform/actions/runs/48579843279",
     "date": "2026-12-10T15:25:53.453Z",
+    "profiles": {
+      "calm": [
+        {
+          "title": "a 90 minute booking on Center Court costs 240",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "the same slot cannot be booked twice",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots are listed for every court and opening hour",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots request without a date is rejected",
+          "status": "expected",
+          "attempts": 1
+        }
+      ],
+      "flaky": [
+        {
+          "title": "a 90 minute booking on Center Court costs 240",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "the same slot cannot be booked twice",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots are listed for every court and opening hour",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots request without a date is rejected",
+          "status": "flaky",
+          "attempts": 2,
+          "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 400\nReceived: 503"
+        }
+      ],
+      "broken": [
+        {
+          "title": "a 90 minute booking on Center Court costs 240",
+          "status": "unexpected",
+          "attempts": 3,
+          "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 240\nReceived: 320"
+        },
+        {
+          "title": "the same slot cannot be booked twice",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots are listed for every court and opening hour",
+          "status": "expected",
+          "attempts": 1
+        },
+        {
+          "title": "slots request without a date is rejected",
+          "status": "expected",
+          "attempts": 1
+        }
+      ]
+    }
+  },
+  {
+    "number": 29,
+    "url": "https://github.com/asa-halperin/automation-platform/actions/runs/48824760410",
+    "date": "2026-12-11T16:26:56.554Z",
     "profiles": {
       "calm": [
         {
